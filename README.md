@@ -7,7 +7,7 @@ Sakurin is a mod menu for CarX Street. It adds quality-of-life changes and bring
 - CarX Street from Steam, 64-bit Windows
 - Run the game in **borderless or windowed** mode (exclusive fullscreen can hide the menu)
 - A whitelisted account (access is limited)
-- Keep `Sakurin.exe` and `Sakurin.dll` in the same folder
+- Keep `Sakurin.exe` outside of the game folder or windows folder (e.g.: ProgramFiles)
 
 ## Usage
 
